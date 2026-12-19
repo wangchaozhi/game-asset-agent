@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#bg)"/>
+  <!-- Stylized Game Asset Frame / Grid -->
+  <rect x="54" y="64" width="112" height="112" rx="22" fill="rgba(255,255,255,0.16)" stroke="#ffffff" stroke-width="10"/>
+  <path d="M74 150 L102 118 L124 140 L146 112" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="94" r="10" fill="#fde047"/>
+  <!-- AI Forge Sparkle -->
+  <path d="M188 58 L195 79 L216 86 L195 93 L188 114 L181 93 L160 86 L181 79 Z" fill="url(#spark)"/>
+  <!-- Bottom Accent Bar -->
+  <rect x="76" y="196" width="104" height="12" rx="6" fill="rgba(255,255,255,0.85)"/>
+</svg>

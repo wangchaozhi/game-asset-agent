@@ -1,6 +1,10 @@
 <div align="center">
   <img src="docs/logo.svg" width="96" height="96" alt="GameAsset Forge Logo" />
   <h1>GameAsset Forge · 游戏素材工坊</h1>
+
+<p align="center">
+  <img src="docs/cover.png" alt="game-asset-agent cover" width="800" />
+</p>
   <p><strong>多智能体协作的游戏素材生成平台（美术总监 / 提示词工程师 / 审查官）</strong></p>
 
   <p>
